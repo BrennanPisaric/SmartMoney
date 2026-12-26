@@ -25,3 +25,7 @@ Browse the web for each live or upcoming decision. Open relevant source pages an
 ## Reply
 
 Lead with the pick, ranking, lean or pass. Include the exact line and price with source and time when relevant. Follow with two or three short reasons and the biggest uncertainty or condition that would change the call. Link directly to the sources near the claims they support. Keep a single decision to a short paragraph or a few bullets, and use a compact table when several picks need comparison.
+
+End each reply with this disclaimer.
+
+> For informational purposes only. Do not rely on this analysis when betting your own money.

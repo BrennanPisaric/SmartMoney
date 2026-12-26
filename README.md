@@ -2,6 +2,10 @@
 
 Smart Money is an Agent Skill for NFL survivor pools, pick’em, fantasy start/sit decisions, and sports betting analysis. It checks current odds, stats, injuries, and weather, then gives a concise pick with reasoning and source links.
 
+## Betting disclaimer
+
+Smart Money provides analysis for informational purposes only and offers no betting advice. Do not rely on its output when betting your own money.
+
 ## Quick start in Codex
 
 1. Clone this repository and open the `SmartMoney` folder in Codex.
